@@ -1,0 +1,141 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+::selection {
+  background-color: #3b82f6;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --bg-blue: #2e4ff0;
+  --color-black-main: #101828;
+  --color-gray-main: #6a7282;
+  --color-green: #00a63e;
+  --color-green-dark: #016630;
+  --color-red: #e7000b;
+  --spacing: 0.25rem;
+  --border-rounded-16: 1rem;
+  --coins-shadow: 0 10px 15px -3px color-mix(in oklab, color-mix(
+            in oklab,
+            oklch(62.3% 0.214 259.815) 20%,
+            transparent
+          )
+          100%, transparent),
+    0 4px 6px -4px color-mix(in oklab, color-mix(
+            in oklab,
+            oklch(62.3% 0.214 259.815) 20%,
+            transparent
+          )
+          100%, transparent);
+
+  --black-box-shadow: 0 0 #000;
+
+  --weight-700: 700;
+  --main-box-shadow: 0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;
+  --padding-32: 2rem;
+  --consuming-border: 1px solid #f6f3f4;
+  --consuming-border-radius: 0.75rem;
+}
+
+body * {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+body img {
+  width: 100%;
+}
+
+.display-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.delete-margin-bottom {
+  margin-bottom: 0 !important;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+._transactions .head span {
+  color: #4a5565;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+._transactions .head h3 {
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 28px;
+  color: var(--color-black-main);
+}
+
+._transactions .head span i {
+  font-size: smaller;
+}
+
+._transactions .head span:hover {
+  color: var(--color-black-main);
+}
+
+.table-lines-between-bottom {
+  border-bottom: 1px solid #fbf9fa;
+}
+
+.table-lines-between-top {
+  border-top: 1px solid #fbf9fa;
+}
+
+.table-span-style {
+  padding: 0.125rem 0.625rem;
+  border-radius: 3.40282e38px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  width: max-content;
+}
+
+.h-95 {
+  height: 95px !important;
+}
+
+.h-98 {
+  height: 98px !important;
+}
+
+.h-92 {
+  height: 92px !important;
+}
+
+.h-96 {
+  height: 96px !important;
+}
+
+.h-42 {
+  height: 42px !important;
+}
+
+.h-45 {
+  height: 45px !important;
+}
+
+.h-38 {
+  height: 38px !important;
+}

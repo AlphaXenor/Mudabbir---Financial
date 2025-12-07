@@ -1,0 +1,53 @@
+@keyframes move-around {
+  0% {
+    background-color: #03ca53;
+  }
+
+  50% {
+    background-color: #69e098;
+  }
+
+  100% {
+    background-color: #03ca53;
+  }
+}
+
+@keyframes w-50 {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 50%;
+  }
+}
+
+@keyframes w-100 {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes w-80 {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 80%;
+  }
+}
+
+@keyframes w-86 {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 86%;
+  }
+}
